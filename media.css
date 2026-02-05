@@ -1,0 +1,145 @@
+@media (max-width: 1200px) {
+  .header1 h5 {
+    margin-right: 200px;
+    margin-top: 25px;
+  }
+  .header1 a {
+    color: white;
+    margin-left: 50px;
+    margin-top: 20px;
+    text-decoration: none;
+  }
+  .header a:hover {
+    color: lightcoral;
+  }
+  .header button {
+    background: #b50ced;
+    background: linear-gradient(
+      90deg,
+      rgba(181, 12, 237, 1) 0%,
+      rgba(18, 49, 227, 1) 100%
+    );
+    color: white;
+    margin-left: 50px;
+    width: 100px;
+    height: 35px;
+    margin-top: 15px;
+    border: none;
+  }
+  .header1 img {
+    margin-top: 15px;
+  }
+  .virtual {
+    /* align-items: center; */
+  }
+  .virtual1 h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #b50ced;
+    color: linear-gradient(
+      90deg,
+      rgba(181, 12, 237, 1) 0%,
+      rgba(18, 49, 227, 1) 100%
+    );
+  }
+  .virtual1 p {
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 15px;
+    margin-bottom: 10px;
+    animation: slidrDown 4s infinite alternate;
+  }
+
+  .virtual1 button {
+    background: #b50ced;
+    background: linear-gradient(
+      90deg,
+      rgba(181, 12, 237, 1) 0%,
+      rgba(18, 49, 227, 1) 100%
+    );
+    border: none;
+    width: 80px;
+    height: 30px;
+  }
+  .virtual2 img {
+    height: 700px;
+  }
+} /* ноутбук үчүн */
+@media (max-width: 992px) {
+  .header1 h5 {
+    margin-right: 200px;
+    margin-top: 25px;
+  }
+  .header1 a {
+    color: white;
+    margin-left: 50px;
+    margin-top: 20px;
+    text-decoration: none;
+  }
+  .header a:hover {
+    color: lightcoral;
+  }
+  .header button {
+    background: #b50ced;
+    background: linear-gradient(
+      90deg,
+      rgba(181, 12, 237, 1) 0%,
+      rgba(18, 49, 227, 1) 100%
+    );
+    color: white;
+    margin-left: 50px;
+    width: 100px;
+    height: 35px;
+    margin-top: 15px;
+    border: none;
+  }
+  .header1 img {
+    margin-top: 15px;
+  }
+} /* планшет үчүн */
+@media (max-width: 768px) {
+  header1 h5 {
+    margin-right: px;
+    margin-top: 25px;
+  }
+  .header1 a {
+    margin-left:20px;
+    margin-top: 20px;
+   
+  }
+  
+  }
+  .header button {
+    background: #b50ced;
+    background: linear-gradient(
+      90deg,
+      rgba(181, 12, 237, 1) 0%,
+      rgba(18, 49, 227, 1) 100%
+    );
+    color: white;
+    margin-left: 20px;
+    width: 80px;
+    height: 35px;
+    margin-top: 15px;
+    border: none;
+  }
+  .header1 img {
+    margin-top: 15px;
+  }
+.virtual1 h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    
+  }
+  
+  .virtual1 button {
+   
+    width: 60px;
+    height: 30px;
+  }
+  .virtual2 img {
+    height: 480px;
+  }
+
+} /* кичине планшет */
+@media (max-width: 480px) {
+} /* телефон үчүн */

@@ -1,0 +1,386 @@
+/* @keyframes slideDown {
+  0% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1270px;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0 auto;
+}
+.header1 {
+  display: flex;
+}
+body {
+  background-image: url("https://img.freepik.com/free-vector/dark-blue-gradient-background_78370-2078.jpg?semt=ais_hybrid&w=740&q=80");
+  width: 1300px;
+  background-size: cover;
+}
+.header1 h5 {
+  color: white;
+  margin-right: 500px;
+  margin-top: 25px;
+}
+.header1 a {
+  color: white;
+  margin-left: 50px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+.header a:hover {
+  color: lightcoral;
+}
+.header button {
+  background: #b50ced;
+  background: linear-gradient(
+    90deg,
+    rgba(181, 12, 237, 1) 0%,
+    rgba(18, 49, 227, 1) 100%
+  );
+  color: white;
+  margin-left: 50px;
+  width: 100px;
+  height: 35px;
+  margin-top: 15px;
+  border: none;
+}
+.header1 img {
+  margin-top: 15px;
+}
+.virtual {
+  display: flex;
+  align-items: center;
+  /* animation: slidrDown 4s ease-in alternate; */
+}
+.virtual1 h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #b50ced;
+  color: linear-gradient(
+    90deg,
+    rgba(181, 12, 237, 1) 0%,
+    rgba(18, 49, 227, 1) 100%
+  );
+}
+.virtual1 p {
+  color: rgba(255, 255, 255, 0.2);
+  font-size: 15px;
+  margin-bottom: 10px;
+  animation: slidrDown 4s infinite alternate;
+}
+
+.virtual1 button {
+  background: #b50ced;
+  background: linear-gradient(
+    90deg,
+    rgba(181, 12, 237, 1) 0%,
+    rgba(18, 49, 227, 1) 100%
+  );
+  border: none;
+  width: 80px;
+  height: 40px;
+}
+.our h1 {
+  color: white;
+  text-align: center;
+}
+.our p {
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  /* width: 400px;
+  height: 90px;
+  border: 2px solid #32323d; */
+}
+.blog6 {
+  width: 370px;
+  height: 336px;
+  border: 2px solid #32323d;
+  border-radius: 30px;
+  margin-top: 10px;
+  /* animation: slideDown 3s ease-in infinite; */
+}
+.blog6 img {
+  margin-left: 150px;
+  margin-top: 20px;
+}
+.blog6 h1 {
+  color: white;
+  margin-left: 50px;
+  margin-top: 20px;
+}
+.blog6 p {
+  color: white;
+  margin-left: 30px;
+  margin-top: 17px;
+}
+.blog6 h5 {
+  color: white;
+  margin-left: 150px;
+  margin-top: 20px;
+}
+.blog {
+  display: flex;
+  gap: 15px;
+}
+
+.blog3 {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+.we {
+  display: flex;
+}
+.we2 h1 {
+  color: white;
+  margin-top: 130px;
+}
+.we2 p {
+  color: white;
+  margin-top: 40px;
+}
+.we2 button {
+  margin-top: 30px;
+  background: #b50ced;
+  background: linear-gradient(
+    90deg,
+    rgba(181, 12, 237, 1) 0%,
+    rgba(18, 49, 227, 1) 100%
+  );
+  border: none;
+  width: 80px;
+  height: 40px;
+  animation: slideDown 3s ease-in infinite;
+}
+.we3 {
+  display: flex;
+  animation: slideDown 3s infinite alternate;
+}
+.we4 h1 {
+  color: white;
+  margin-top: 130px;
+}
+.we4 p {
+  color: white;
+  margin-top: 40px;
+}
+.we4 button {
+  margin-top: 30px;
+  background: #b50ced;
+  background: linear-gradient(
+    90deg,
+    rgba(181, 12, 237, 1) 0%,
+    rgba(18, 49, 227, 1) 100%
+  );
+  border: none;
+  width: 80px;
+  height: 40px;
+}
+.met {
+  text-align: center;
+}
+.met h1 {
+  color: white;
+  margin-top: 50px;
+}
+.met p {
+  color: white;
+  margin-top: 35px;
+}
+.blog5 {
+  width: 270px;
+  height: 266px;
+  border: 2px solid #32323d;
+  border-radius: 30px;
+  margin-top: 40px;
+  text-align: center;
+  padding: 20px;
+}
+.blog7 {
+  width: 90px;
+  height: 90px;
+  margin-left: 50px;
+}
+.blog5 h1 {
+  color: white;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.blog5 h5 {
+  color: white;
+  margin-bottom: 20px;
+}
+.blog8 {
+  display: flex;
+  gap: 15px;
+  margin-left: 50px;
+}
+.blog4 {
+  display: flex;
+  gap: 20px;
+}
+.enter {
+  width: 1130px;
+  height: 266px;
+  border: 2px solid #32323d;
+  border-radius: 30px;
+  margin-top: 90px;
+}
+.enter h1 {
+  color: white;
+  text-align: center;
+  margin-top: 70px;
+}
+.enter p {
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+}
+.enter1 {
+  width: 900px;
+  height: 70px;
+  border: 2px solid #32323d;
+  border-radius: 30px;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  margin-left: 100px;
+  display: flex;
+}
+.enter1 h6 {
+  color: rgba(255, 255, 255, 0.341);
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.enter1 img {
+  width: 16px;
+  height: 16px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+/* .enter1 button {
+  background: #b50ced;
+  background: linear-gradient(
+    90deg,
+    rgba(181, 12, 237, 1) 0%,
+    rgba(18, 49, 227, 1) 100%
+  );
+  border: none;
+  width: 100px;
+  height: 50px;
+} */
+.enter2 {
+  width: 150px;
+  height: 50px;
+  border: 2px solid #32323d;
+  border-radius: 30px;
+
+  margin-left: 100px;
+  background: #b50ced;
+  background: linear-gradient(
+    90deg,
+    rgba(181, 12, 237, 1) 0%,
+    rgba(18, 49, 227, 1) 100%
+  );
+  border: none;
+  margin-left: 550px;
+  padding-bottom: 20px;
+  position: relative;
+  bottom: -10px;
+  animation: slideDown 2s infinite alternate;
+}
+.enter2 h5 {
+  margin-left: 50px;
+  margin: 5px;
+  position: relative;
+  top: -25px;
+  left: 50px;
+}
+.zone {
+  display: flex;
+}
+.zone2 {
+  display: flex;
+  color: rgba(255, 255, 255, 0.663);
+}
+.zone3 {
+  display: flex;
+  color: rgba(255, 255, 255, 0.663);
+}
+.zone4 {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.zone1 {
+  margin-top: 50px;
+  color: rgba(255, 255, 255, 0.663);
+}
+.zone5 {
+  margin-top: 50px;
+  color: rgba(255, 255, 255, 0.663);
+}
+.zone5 h6 {
+  margin-left: 80px;
+  margin-top: 8px;
+}
+.privacy {
+  display: flex;
+  margin-top: 40px;
+}
+.privacy h3 {
+  color: rgba(255, 255, 255, 0.664);
+  margin-right: 450px;
+}
+.privacy h4 {
+  color: rgba(255, 255, 255, 0.664);
+  margin-left: 50px;
+}
+.main {
+  background-color: white;
+  width: 1100px;
+  height: 500px;
+  margin-top: 200px;
+  margin-left: 100px;
+}
+
+/* @keyframes slideDown {
+  0% {
+    transform: scale(1.5);
+  }
+  100% {
+    transition: ;
+  }
+} */
+.main1 {
+  border: 2px solid #0b0be6;
+  width: 400px;
+  height: 400px;
+  margin-left: 70px;
+  position: relative;
+  top: 50px;
+}
+.main1 button {
+  background-color: #0b0be6;
+  width: 20px;
+  height: 20px;
+  border: none;
+  /* animation: slidDown 3s ease infinite; */
+}
+/* @keyframes {
+  0% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1.5);
+  }
+} */
